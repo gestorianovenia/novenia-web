@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Novenia | Elige tu plan</title>
+
+<style>
+body{
+    margin:0;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg,#06243a,#00b7c7);
+    color:#0b2230;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.hero{
+    text-align:center;
+    color:white;
+    margin-bottom:40px;
+}
+
+.hero h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    font-size:18px;
+    opacity:0.9;
+}
+
+/* CARDS */
+.cards{
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+.featured{
+    transform:scale(1.05);
+    border:2px solid #00b7c7;
+}
+
+.badge{
+    background:#00b7c7;
+    color:white;
+    padding:5px 10px;
+    border-radius:20px;
+    font-size:12px;
+    display:inline-block;
+    margin-bottom:10px;
+}
+
+.price{
+    font-size:40px;
+    font-weight:bold;
+    margin:15px 0;
+}
+
+ul{
+    list-style:none;
+    padding:0;
+    text-align:left;
+}
+
+ul li{
+    margin:10px 0;
+}
+
+button{
+    margin-top:20px;
+    padding:14px;
+    width:100%;
+    border:none;
+    border-radius:10px;
+    background:#0b2230;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#000;
+}
+
+/* SOPORTE */
+.support{
+    margin-top:50px;
+    background:white;
+    padding:25px;
+    border-radius:20px;
+}
+
+.support h2{
+    margin-top:0;
+}
+
+/* CTA FINAL */
+.cta{
+    margin-top:40px;
+    text-align:center;
+    color:white;
+}
+
+.cta a{
+    display:inline-block;
+    margin-top:15px;
+    padding:15px 25px;
+    background:#ffffff;
+    color:#0b2230;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+footer{
+    margin-top:40px;
+    text-align:center;
+    color:white;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Elige el plan ideal para tu negocio</h1>
+    <p>Soluciones claras, estratégicas y adaptadas a cada etapa</p>
+</div>
+
+<!-- PLANES -->
+<div class="cards">
+
+<div class="card">
+    <h2>Básico</h2>
+    <div class="price">49€</div>
+    <p>Pago por sesión</p>
+    <ul>
+        <li>✔ Diagnóstico inicial</li>
+        <li>✔ Análisis del negocio</li>
+        <li>✔ 1 sesión estratégica</li>
+    </ul>
+    <button onclick="window.location.href='TU_LINK_FORMULARIO'">
+        Elegir plan
+    </button>
+</div>
+
+<div class="card featured">
+    <div class="badge">Más elegido</div>
+    <h2>Profesional</h2>
+    <div class="price">129€</div>
+    <p>Mensual</p>
+    <ul>
+        <li>✔ Todo lo del básico</li>
+        <li>✔ Plan estratégico</li>
+        <li>✔ 3 sesiones</li>
+        <li>✔ Seguimiento</li>
+    </ul>
+    <button onclick="window.location.href='TU_LINK_FORMULARIO'">
+        Elegir plan
+    </button>
+</div>
+
+<div class="card">
+    <h2>Premium</h2>
+    <div class="price">249€</div>
+    <p>Mensual</p>
+    <ul>
+        <li>✔ Todo lo del profesional</li>
+        <li>✔ Acompañamiento continuo</li>
+        <li>✔ Soporte prioritario</li>
+    </ul>
+    <button onclick="window.location.href='TU_LINK_FORMULARIO'">
+        Elegir plan
+    </button>
+</div>
+
+</div>
+
+<!-- SOPORTE -->
+<div class="support">
+    <h2>Soporte técnico incluido</h2>
+    <p>✔ Atención personalizada</p>
+    <p>✔ Resolución de incidencias</p>
+    <p>✔ Seguimiento continuo</p>
+</div>
+
+<!-- CTA FINAL -->
+<div class="cta">
+    <h2>¿No sabes qué plan elegir?</h2>
+    <p>Responde nuestro formulario y te asesoramos</p>
+    <a href="TU_LINK_FORMULARIO">Empezar ahora</a>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>Expertes en el teu negoci, compromeses amb el teu èxit.</p>
+</footer>
+
+</div>
+
+</body>
+</html>
